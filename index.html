@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FREE Chatbot - Limited Offer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white">
+  <section class="py-16 px-6 text-center bg-gradient-to-r from-blue-600 to-purple-600">
+    <div class="max-w-3xl mx-auto">
+      <div class="inline-block bg-white text-blue-600 px-4 py-1 rounded-full font-bold text-sm mb-4">LIMITED TIME</div>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">FREE Chatbot</h1>
+      <p class="text-xl mb-8">I'll set it up for FREE. You pay only if you love it.</p>
+    </div>
+  </section>
+
+  <section class="py-12 px-6">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl font-bold text-center mb-8">Here's the Deal</h2>
+      <div class="bg-slate-800 rounded-xl p-8">
+        <div class="flex items-start gap-4 mb-6">
+          <div class="text-3xl">✅</div>
+          <div>
+            <h3 class="font-bold text-lg">I set it up for FREE</h3>
+            <p class="text-slate-400">£199 setup fee = £0</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 mb-6">
+          <div class="text-3xl">✅</div>
+          <div>
+            <h3 class="font-bold text-lg">14-day free trial</h3>
+            <p class="text-slate-400">Use it for 2 weeks. If you don't love it, walk away.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 mb-6">
+          <div class="text-3xl">✅</div>
+          <div>
+            <h3 class="font-bold text-lg">Only £49/mo after</h3>
+            <p class="text-slate-400">Less than hiring someone for 1 hour/day</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">✅</div>
+          <div>
+            <h3 class="font-bold text-lg">Cancel anytime</h3>
+            <p class="text-slate-400">No contracts. No commitments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-6 bg-slate-800">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl font-bold text-center mb-8">What It Does</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="bg-slate-700 p-4 rounded-lg">💬 Answers questions 24/7</div>
+        <div class="bg-slate-700 p-4 rounded-lg">📋 Collects leads</div>
+        <div class="bg-slate-700 p-4 rounded-lg">📅 Books appointments</div>
+        <div class="bg-slate-700 p-4 rounded-lg">🔗 Integrates with your site</div>
+        <div class="bg-slate-700 p-4 rounded-lg">📊 Shows visitor data</div>
+        <div class="bg-slate-700 p-4 rounded-lg">🌐 Multi-language</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-6">
+    <div class="max-w-xl mx-auto">
+      <h2 class="text-2xl font-bold text-center mb-8">Claim Your FREE Chatbot</h2>
+      <form id="form" class="space-y-4">
+        <input type="text" name="name" placeholder="Your Name" required class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-3">
+        <input type="text" name="business" placeholder="Business Name" required class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-3">
+        <input type="email" name="email" placeholder="Email" required class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-3">
+        <input type="tel" name="phone" placeholder="Phone Number" required class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-3">
+        <select name="type" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-3">
+          <option value="">Business Type</option>
+          <option value="restaurant">Restaurant</option>
+          <option value="salon">Salon</option>
+          <option value="dental">Dental</option>
+          <option value="gym">Gym</option>
+          <option value="plumber">Plumber</option>
+          <option value="electrician">Electrician</option>
+          <option value="other">Other</option>
+        </select>
+        <button type="submit" class="w-full bg-blue-500 py-4 rounded-lg font-bold text-lg">Claim FREE Setup</button>
+      </form>
+      <div id="success" class="hidden text-center py-8">
+        <div class="text-5xl mb-4">🎉</div>
+        <h3 class="text-xl font-bold mb-2">You're In!</h3>
+        <p class="text-slate-400">I'll call you within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-slate-500 text-sm">
+    <p>Offer limited to first 20 businesses</p>
+  </footer>
+
+  <script>
+    document.getElementById('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      console.log('FREE CHATBOT:', Object.fromEntries(new FormData(e.target)));
+      this.classList.add('hidden');
+      document.getElementById('success').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
